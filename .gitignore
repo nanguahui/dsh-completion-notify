@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.env
+.env.*
+.credentials*
+completion-notify-verify/
+webhook.log
+.DS_Store

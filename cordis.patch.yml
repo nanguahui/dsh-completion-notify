@@ -1,0 +1,3 @@
+- insert:
+    - id: completion-notify
+      name: '@local/dsh-completion-notify'

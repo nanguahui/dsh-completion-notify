@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Task completion notifications",
+    "description": "After each main-session turn ends, notifies you that the task is complete through WeCom bots, DingTalk bots, Feishu bots, SMTP email, or generic webhooks; several channels can run at once. By default the model used for that conversation writes a completion summary of at most 40 Chinese characters; on timeout or failure it falls back to the last assistant reply and then to “任务完成了”. The summary model can follow the conversation model, choose automatically, or use a specific model. Add channels, save, and send a test notification on the Plugins → Task completion notifications page; Recent sends shows the content source, summary model, failure reason, and pushed message (memory only). Only completed top-level turns notify; subagents are skipped, and failure notifications are off by default. AI summaries add one small model call per turn and send an excerpt of the user request and final assistant reply to that model; notification content goes to your configured channels. Secrets stay in the local DSH credential store. Turning the plugin off stops turn handling and removes its settings API.",
+    "detail": "docs/DETAIL.md"
+  }
+}
